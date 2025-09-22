@@ -1,0 +1,12 @@
+Contracts: A contract is a legally enforceable agreement between two or more parties that creates obligations. Essential elements include offer, acceptance, consideration, legal capacity, and lawful purpose.
+Breach of Contract: A breach occurs when a party fails to perform a contractual promise. Remedies can include damages, specific performance, or rescission depending on jurisdiction and contract terms.
+Tort Law: Torts are civil wrongs that cause harm or loss, giving rise to legal liability. Common torts include negligence, intentional infliction of harm, and strict liability.
+Negligence: Negligence requires duty of care, breach, causation, and damages. Professionals may be held to higher standards based on their role.
+Intellectual Property: Copyright protects original works of authorship; trademarks protect brand identifiers; patents protect inventions meeting novelty and non-obviousness criteria.
+Employment Law (Overview): Employment law covers hiring, termination, wages, discrimination, workplace safety, and employee benefits; local statutes and contracts govern many specifics.
+Data Privacy Basics: Data privacy laws regulate how personal data is collected, stored, used, and shared. Different jurisdictions (e.g., EU GDPR, US state laws) have different requirements.
+Consumer Protection: Consumer protection laws guard against unfair, deceptive or fraudulent practices in the marketplace and provide consumers with remedies.
+Corporate Formation: Common business entities include sole proprietorships, partnerships, limited liability companies (LLCs), and corporations; each has distinct tax, liability, and governance features.
+Dispute Resolution: Common mechanisms include negotiation, mediation, arbitration, and litigation. Contracts often specify choice-of-law and dispute resolution clauses.
+Legal Disclaimer: This chatbot provides general legal information only and is not a substitute for professional legal advice. For legal advice about your specific situation, consult a qualified attorney.
+
